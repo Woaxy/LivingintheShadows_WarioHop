@@ -1,0 +1,6 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/LightBackground.png","c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/bin/DesktopGL/Content/LightBackground.xnb","TextureProcessor","Texture2DContent",55045,2943701,0,2265419
+"c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/nightBackground.png","c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/bin/DesktopGL/Content/nightBackground.xnb","TextureProcessor","Texture2DContent",19923,1835093,0,0538646
+"c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/oyunFontu.spritefont","c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/bin/DesktopGL/Content/oyunFontu.xnb","FontDescriptionProcessor","SpriteFontContent",2068,21529,0,0882088
+"c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/player.png","c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/bin/DesktopGL/Content/player.xnb","TextureProcessor","Texture2DContent",1057,4725,0,0051302
+"c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/tileset_blocks.png","c:/Users/user/Desktop/TheWarioHop/WarioHop/WarioHop/Content/bin/DesktopGL/Content/tileset_blocks.xnb","TextureProcessor","Texture2DContent",761,6229,0,0046204
